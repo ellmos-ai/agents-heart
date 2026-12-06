@@ -39,7 +39,7 @@ def test_manifest_schema_and_boundaries():
     assert m["boundaries"]["network"] == "none"
     assert m["boundaries"]["data"] == "user-local"
     assert set(m["boundaries"]["platforms"]) == {"windows", "macos", "linux"}
-    assert m["source_of_truth"]["repository"] == "https://github.com/ellmos-ai/agents-heart"
+    assert m["source_of_truth"]["repository"] == "https://github.com/open201miles/agents-heart"
 
 
 def test_license_exists_and_is_mit():
